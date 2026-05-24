@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Checkpoint: Restore Everything",
+      "dependsOn": [
+        "Checkpoint: C:\\nvm4w\\nodejs\\node.exe --max-old-space-size=8034 (0)"
+      ],
+      "dependsOrder": "parallel",
+      "runOptions": {
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "silent",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Checkpoint: C:\\nvm4w\\nodejs\\node.exe --max-old-space-size=8034 (0)",
+      "type": "shell",
+      "command": "C:\\nvm4w\\nodejs\\node.exe --max-old-space-size=8034 C:\\nvm4w\\nodejs\\node_modules\\@google\\gemini-cli\\bundle\\gemini.js",
+      "options": {
+        "cwd": "C:\\Users\\stopi\\OneDrive\\Desktop\\cli-command"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "showReuseMessage": false,
+        "clear": true,
+        "group": "checkpoint-0"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

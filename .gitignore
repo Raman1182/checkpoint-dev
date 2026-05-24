@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+features.md
+prompt.md
+result.md
+suggestions.md
+
+# Checkpoint Storage
+# Ignore local snapshots by default, but allow committing team snapshots if desired.
+# Note: Team snapshots are stored in .checkpoint/snapshots/
+.checkpoint/
+!.checkpoint/snapshots/
